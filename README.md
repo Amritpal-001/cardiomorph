@@ -6,7 +6,7 @@
 
 ---
 
-![CardioMorph Atlas overview](figure/overview.svg)
+![CardioMorph Atlas overview](figure/overview_figure_Cardiomorph.png)
 
 ---
 
