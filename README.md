@@ -2,6 +2,12 @@
 
 **CardioMorph Atlas: A Statistical Approach to Evaluate Association between Pulmonary Tuberculosis and Cardiac Morphology from Chest X-rays**
 
+[**Paper**](https://www.thelancet.com/journals/ebiom/article/PIIS2352-3964(26)00269-0/fulltext) &nbsp;|&nbsp; [**Project Website**](https://amritpal-001.github.io/cardiomorph_ebiomedicine/) &nbsp;|&nbsp; [**Code**](https://github.com/Amritpal-001/cardiomorph)
+
+---
+
+![CardioMorph Atlas overview](figure/overview.svg)
+
 ---
 
 ## Overview
@@ -36,6 +42,8 @@ cardiomorph_online_repo/
 ---
 
 ## Pipeline
+
+![CardioMorph workflow: segmentation, registration, atlas & vector-field analysis, feature extraction](figure/Figure2.png)
 
 The full pipeline is orchestrated via [main.sh](main.sh) and consists of the following stages:
 
@@ -104,18 +112,23 @@ The datasets used in this study (Shenzhen, TBX11K, TB Portals, MIMIC) are public
 If you use this code, please cite:
 
 ```bibtex
-@article{singh2025cardiomorph,
+@article{singh2026cardiomorph,
   title   = {CardioMorph Atlas: A Statistical Approach to Evaluate Association
              between Pulmonary Tuberculosis and Cardiac Morphology from Chest X-rays},
   author  = {Singh, Amritpal and Azamat, Sena and Modanwal, Gourav and
              Mutha, Pushkar and Fu, Pingfu and Gandhi, Neel R. and
              Dhamdhere, Rohan and Lebowitz, Mendel and Al-Kindi, Sadeer and
              Aggarwal, Anurag and Xie, Yingda L. and Madabhushi, Anant},
-  journal = {TODO: journal name},
-  year    = {2025},
-  doi     = {TODO: DOI}
+  journal = {eBioMedicine},
+  volume  = {130},
+  pages   = {106385},
+  year    = {2026},
+  month   = {August},
+  doi     = {10.1016/j.ebiom.2026.106385}
 }
 ```
+
+Singh, Amritpal, Sena Azamat, Gourav Modanwal, et al. 2026. "CardioMorph Atlas: A Statistical Approach to Evaluate Association between Pulmonary Tuberculosis and Cardiac Morphology from Chest X-Rays." *eBioMedicine* 130 (August): 106385. https://doi.org/10.1016/j.ebiom.2026.106385.
 
 ---
 
